@@ -4,8 +4,6 @@
 
 Cap & Bloom makes pixel-art graduation cards for every chapter and every dream. Choose a design, add a graduate, write your wishes, and send something they will want to keep.
 
-![Cap & Bloom poster](poster.png)
-
 ## What you get
 
 - 9 pixel card designs, each with its own layout
